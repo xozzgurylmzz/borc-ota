@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#1E0301">
+<meta name="robots" content="noindex, nofollow">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>Borçkıran · Test kurulumu</title>
+<style>
+  :root {
+    --deep: #1E0301; --top: #5A0A04; --mid: #E2561B; --low: #F4A878; --accent: #FF6A1F;
+    --text: #FFFFFF; --text2: rgba(255,255,255,.74); --muted: rgba(255,255,255,.5); --edge: rgba(255,255,255,.16);
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--deep); }
+  body {
+    margin: 0; min-height: 100svh; color: var(--text);
+    background: linear-gradient(180deg, var(--deep) 0%, var(--top) 34%, var(--mid) 78%, var(--low) 118%);
+    font: 400 16px/1.5 -apple-system, "SF Pro Display", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .sun { position: fixed; left: 50%; top: 9vh; width: min(64vw, 280px); aspect-ratio: 1; transform: translateX(-50%);
+    border-radius: 50%; pointer-events: none;
+    background: radial-gradient(circle at 50% 42%, #FFD9B8 0%, #FF9A55 32%, rgba(255,106,31,.55) 58%, rgba(255,106,31,0) 72%);
+    filter: blur(2px); opacity: .9; }
+  main { position: relative; max-width: 520px; margin: 0 auto; min-height: 100svh;
+    padding: max(22px, env(safe-area-inset-top)) 22px max(28px, env(safe-area-inset-bottom));
+    display: flex; flex-direction: column; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; letter-spacing: -.01em; }
+  .brand img { width: 32px; height: 32px; border-radius: 8px; }
+  .spacer { flex: 1 0 34vh; }
+  h1 { font-weight: 700; font-size: clamp(32px, 9vw, 40px); line-height: 1.08; letter-spacing: -.025em; margin: 0 0 12px; }
+  .lead { color: var(--text2); margin: 0 0 26px; }
+  .cta { display: flex; align-items: center; justify-content: center; min-height: 56px; border-radius: 999px;
+    background: #0C0B0B; color: #fff; font-weight: 600; font-size: 17px; text-decoration: none;
+    box-shadow: 0 12px 28px rgba(30,3,1,.45); }
+  .cta:active { transform: scale(.985); }
+  .cta:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+  .steps { margin: 28px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--edge); counter-reset: s; }
+  .steps li { display: grid; grid-template-columns: 28px 1fr; gap: 12px; padding: 13px 0;
+    border-bottom: 1px solid var(--edge); color: var(--text2); font-size: 15px; }
+  .steps li::before { counter-increment: s; content: counter(s); width: 24px; height: 24px; border-radius: 50%;
+    display: grid; place-items: center; font-size: 12px; font-weight: 700; border: 1px solid var(--edge); color: #fff; }
+  .steps strong { color: var(--text); font-weight: 600; }
+  footer { margin-top: 22px; color: rgba(30,3,1,.7); font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="sun" aria-hidden="true"></div>
+<main>
+  <div class="brand"><img src="apple-touch-icon.png" alt="">Borçkıran</div>
+  <div class="spacer"></div>
+  <h1>Borçlarının zincirini kır.</h1>
+  <p class="lead">Bu sayfa yalnız kayıtlı test iPhone'u içindir. Kurulum birkaç saniye sürer.</p>
+  <a class="cta" href="itms-services://?action=download-manifest&amp;url=https://xozzgurylmzz.github.io/borc-ota/manifest.plist">iPhone'a yükle</a>
+  <ol class="steps">
+    <li><span>Bu sayfayı iPhone'da <strong>Safari</strong> ile aç.</span></li>
+    <li><span><strong>iPhone'a yükle</strong>'ye dokun, ardından <strong>Yükle</strong>'yi onayla.</span></li>
+    <li><span>İlk açılışta <strong>Ayarlar › Gizlilik ve Güvenlik › Geliştirici Modu</strong> istenirse aç ve cihazı yeniden başlat.</span></li>
+  </ol>
+  <footer>Test sürümü 1.0 (1) · Ad Hoc dağıtım</footer>
+</main>
+</body>
+</html>
